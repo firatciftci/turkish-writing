@@ -1,0 +1,17 @@
+{
+  "name": "turkish-writing",
+  "owner": {
+    "name": "Fırat Çiftçi",
+    "url": "https://github.com/firatciftci"
+  },
+  "metadata": {
+    "description": "Write, translate, and revise Turkish so that it reads as if it were originally written in Turkish."
+  },
+  "plugins": [
+    {
+      "name": "turkish-writing",
+      "source": "./",
+      "description": "Write, translate, and revise Turkish so that it reads as if it were originally written in Turkish."
+    }
+  ]
+}

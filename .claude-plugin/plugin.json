@@ -1,0 +1,20 @@
+{
+  "name": "turkish-writing",
+  "version": "1.0.0",
+  "description": "Write, translate, and revise Turkish so that it reads as if it were originally written in Turkish.",
+  "author": {
+    "name": "Fırat Çiftçi",
+    "url": "https://github.com/firatciftci"
+  },
+  "homepage": "https://github.com/firatciftci/turkish-writing",
+  "repository": "https://github.com/firatciftci/turkish-writing",
+  "license": "MIT",
+  "keywords": [
+    "turkish",
+    "türkçe",
+    "writing",
+    "editing",
+    "localization",
+    "translation"
+  ]
+}

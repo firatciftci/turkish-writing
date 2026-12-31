@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turkish Writing"
+  short_description: "Write and edit natural Turkish prose and UI copy"
+  default_prompt: "Use $turkish-writing to rewrite this text for readers in Turkey, preserving its facts and intended tone."
